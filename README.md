@@ -31,7 +31,6 @@ graph TD
 
 ## Structure du repo
 
-
 ```
 labo-infra/
 ├── docs/          → documentation technique par service
@@ -39,11 +38,6 @@ labo-infra/
 ├── screenshots/   → captures d'écran
 └── writeups/      → challenges Root-Me documentés
 ```
-
-
-## Lancer la documentation en local
-
-Ouvrir avec VSCode
 
 ## Writeups Root-Me
 
