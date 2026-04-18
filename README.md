@@ -21,13 +21,15 @@ graph TD
 
 ## Stack technique
 
-- **Hyperviseur** : Hyper-V (Windows)
-- **DHCP/DNS** : isc-dhcp-server (Debian 12)
-- **Gestion de parc** : GLPI + FusionInventory (Debian 12)
-- **Supervision** : Zabbix (Debian 12)
-- **DMZ** : nginx (Debian 12)
-- **Clients** : Debian 12 Desktop
-- **Sécurité / Pentest** : Kali Linux (challenges Root-Me)
+* Hyperviseur : Hyper-V (Windows 11)
+* Firewall : OPNsense (DMZ / LAN / WAN)
+* DHCP/DNS : isc-dhcp-server (Debian 12)
+* Gestion de parc : GLPI + FusionInventory (Debian 12)
+* Supervision : Zabbix (Debian 12)
+* DMZ : nginx (Debian 12)
+* Clients : Debian 12 Desktop (+ Docker à terme pour des configs variées)
+* Sécurité / Pentest : Kali Linux
+* Windows Server : prévu en phase 2 (AD, GPO)
 
 ## Structure du repo
 
